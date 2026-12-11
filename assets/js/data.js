@@ -4,7 +4,7 @@ var PAGE_DATA = {
         title: { english: "1. Feta Vandan", hindi: "जघन्य (फेटा वंदन)", gujrati: "જઘન્ય (ફેટા વંદન)" },
       slides: [
     {
-        image: "./assets/images/1/1/1.jpeg",
+        video: "./assets/videos/1/1/1.mp4",
         fit: "zoom",
         caption: {
             english: "Feta Vandan is performed by joining 2 hands, touching forehead, slightly bending the head and saying 'Mathaen Vandami'.",
@@ -13,7 +13,7 @@ var PAGE_DATA = {
         }
     },
     {
-        image: "./assets/images/1/1/2.jpeg",
+        video: "./assets/videos/1/1/2.mp4",
         fit: "cover",
         caption: {
             english: "Feta Vandan is performed when we meet a Sadhu Bhagwant on the road or during Gochari.",
@@ -22,7 +22,7 @@ var PAGE_DATA = {
         }
     },
     {
-        image: "./assets/images/1/1/3.jpeg",
+        video: "./assets/videos/1/1/3.mp4",
         fit: "cover",
         caption: {
             english: "It is also performed when a Sadhu Bhagwant is busy or standing.",
@@ -31,7 +31,7 @@ var PAGE_DATA = {
         }
     },
     {
-        image: "./assets/images/1/1/4.jpeg",
+        video: "./assets/videos/1/1/4.mp4",
         fit: "cover",
         caption: {
             english: "After Devsi Pratikraman also, we must perform Feta Vandan and say “Trikaal Vandana”",
@@ -51,7 +51,7 @@ var PAGE_DATA = {
     },
     slides: [
         {
-            image: "./assets/images/1/2/1.png",
+            video: "./assets/videos/1/2/1.mp4",
             fit: "fit",
             caption: {
                 english: "Thobh Vandan is a complete Vandan performed with Shree Ichchhkar Sutra and Shree Abbhutthio Sutra.",
@@ -60,7 +60,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/1/2/2.png",
+            video: "./assets/videos/1/2/2.mp4",
             fit: "fit",
             caption: {
                 english: "It should be performed when the Sadhu Bhagwant is seated.",
@@ -80,7 +80,7 @@ var PAGE_DATA = {
     },
     slides: [
         {
-            image: "./assets/images/1/3/1.png",
+            video: "./assets/videos/1/3/1.mp4",
             fit: "fit",
             caption: {
                 english: "Dwadashavart Vandan is performed with Suguru Vandana Sutra.",
@@ -89,7 +89,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/1/3/2.png",
+            video: "./assets/videos/1/3/2.mp4",
             fit: "fit",
             caption: {
                 english: "It is considered as the most respectful form of Vandan.",
@@ -98,7 +98,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/1/3/3.png",
+            video: "./assets/videos/1/3/3.mp4",
             fit: "fit",
             caption: {
                 english: "It is usually performed during Paushadh and Pratikraman.",
@@ -119,7 +119,7 @@ var PAGE_DATA = {
     },
     slides: [
         {
-            image: "./assets/images/5/1.png",
+            video: "./assets/videos/5/1.mp4",
             fit: "fit",
             caption: {
                 english: "Guru Vandan is an act that helps us shed our arrogance and receive our Guru's blessings, fostering modesty in our lives.",
@@ -128,7 +128,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/5/2.png",
+            video: "./assets/videos/5/2.mp4",
             fit: "fit",
             caption: {
                 english: "“Vandan” or “Bowing” is an act which prepares a seeker for surrender, a prerequisite for Liberation (Moksh)",
@@ -137,7 +137,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/5/3.png",
+            video: "./assets/videos/5/3.mp4",
             fit: "fit",
             caption: {
                 english: "GURU means one who shows us the path to Liberation (Moksh).",
@@ -146,7 +146,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/5/4.png",
+            video: "./assets/videos/5/4.mp4",
             fit: "fit",
             caption: {
                 english: "Guru Bhagwants serve as a bridge between us and the path of Dharma shown by Tirthankar Bhagwants",
@@ -155,7 +155,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/5/5.png",
+            video: "./assets/videos/5/5.mp4",
             fit: "fit",
             caption: {
                 english: "In the absence of Tirthankar Bhagwants, Jain Acharyas, Upadhyayas and Sadhu Bhagwants are our true Gurus",
@@ -164,7 +164,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/5/6.png",
+            video: "./assets/videos/5/6.mp4",
             fit: "fit",
             caption: {
                 english: "To remember the benevolence our Guru Bhagwant has done for us and to show our gratitude and respect, we should perform Guru Vandan daily.",
@@ -184,7 +184,7 @@ var PAGE_DATA = {
     },
     slides: [
         {
-            image: "./assets/images/2/1.png",
+            video: "./assets/videos/2/1.mp4",
             fit: "fit",
             caption: {
                 english: "When guru bhagwant is at Peace.",
@@ -193,7 +193,7 @@ var PAGE_DATA = {
             }
         },
         {
-            image: "./assets/images/2/2.png",
+            video: "./assets/videos/2/2.mp4",
             fit: "fit",
             caption: {
                 english: "When Guru Bhagwant is sitting at his place.",
@@ -212,7 +212,7 @@ avoid: {
     },
     slides: [
         {
-            image: "./assets/images/3/1.png",
+            video: "./assets/videos/3/1.mp4",
             fit: "fit",
             caption: {
                 english: "When Guru Bhagwant is busy in some work or his face is in the opposite direction",
@@ -221,7 +221,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/3/2.png",
+            video: "./assets/videos/3/2.mp4",
             fit: "fit",
             caption: {
                 english: "When Guru Bhagwant is resting",
@@ -230,7 +230,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/3/3.png",
+            video: "./assets/videos/3/3.mp4",
             fit: "fit",
             caption: {
                 english: "When Guru Bhagwant is having Gochari",
@@ -239,7 +239,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/3/4.png",
+            video: "./assets/videos/3/4.mp4",
             fit: "fit",
             caption: {
                 english: "When Guru Bhagwant is Standing or walking or on the Road",
@@ -248,7 +248,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/3/5.png",
+            video: "./assets/videos/3/5.mp4",
             fit: "fit",
             caption: {
                 english: "When Guru Bhagwant is going outside.",
@@ -276,7 +276,7 @@ avoid: {
     },
     slides: [
         {
-            image: "./assets/images/4/1.png",
+            video: "./assets/videos/4/1.mp4",
             fit: "fit",
             caption: {
                 english: "Girls can perform Vandan to a Sadhu Bhagwant as well as a Sadhviji Bhagwant.",
@@ -285,7 +285,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/4/2.png",
+            video: "./assets/videos/4/2.mp4",
             fit: "fit",
             caption: {
                 english: "Boys can only perform Feta Vandan (Matthaen Vandami) to Sadhviji Bhagwant.",
@@ -294,7 +294,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/4/3.png",
+            video: "./assets/videos/4/3.mp4",
             fit: "fit",
             caption: {
                 english: "Boys should not go to a Sadhviji Bhagwant’s (Shravika) Upashray after sunset",
@@ -303,7 +303,7 @@ avoid: {
             }
         },
         {
-            image: "./assets/images/4/4.png",
+            video: "./assets/videos/4/4.mp4",
             fit: "fit",
             caption: {
                 english: "Girls should not go to a Sadhu Bhagwant’s (Shravak) Upashray after sunset",

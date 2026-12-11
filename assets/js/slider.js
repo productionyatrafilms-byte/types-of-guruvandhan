@@ -34,7 +34,7 @@ $(function () {
 
     $.each(page.slides, function (index, slide) {
         slides += '<div class="swiper-slide slider-slide slider-slide-' + slide.fit + '">' +
-            '<img class="slider-image" src="' + slide.image + '" alt="' + escapeHtml(page.title.english) + ', step ' + (index + 1) + '">' +
+            '<video class="slider-image" src="' + slide.video + '" muted loop playsinline preload="none" aria-label="' + escapeHtml(page.title.english) + ', step ' + (index + 1) + '"></video>' +
             '</div>';
 
         captions += '<div class="swiper-slide caption-slide">' +
@@ -63,6 +63,28 @@ $(function () {
         speed: 600
     });
 
+    function playActiveSlide(swiper) {
+        $(swiper.slides).each(function (index, slide) {
+            var video = $(slide).find("video")[0];
+
+            if (!video) {
+                return;
+            }
+
+            if (index === swiper.activeIndex) {
+                video.preload = "auto";
+                var played = video.play();
+                if (played && played.catch) {
+                    played.catch(function () {});
+                }
+            } else {
+                video.pause();
+                video.preload = "none";
+                video.currentTime = 0;
+            }
+        });
+    }
+
     var mainSwiper = new Swiper(".main-swiper", {
         slidesPerView: 1,
         speed: 600,
@@ -76,11 +98,13 @@ $(function () {
         on: {
             slideChange: function () {
                 $stage.toggleClass("is-last-slide", this.isEnd);
+                playActiveSlide(this);
             }
         }
     });
 
     $stage.toggleClass("is-last-slide", mainSwiper.isEnd);
+    playActiveSlide(mainSwiper);
 
     val(sessionStorage.getItem("lang") || "English");
 });

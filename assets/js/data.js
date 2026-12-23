@@ -1,6 +1,14 @@
 var PAGE_DATA = {
     feta: {
         titleSize: "narrow",
+    lastLink: {
+        href: "./Thobh.html",
+        label: {
+            english: "Madhyam",
+            hindi: "मध्यम",
+            gujrati: "મધ્યમ"
+        }
+    },
         title: { english: "1. Feta Vandan", hindi: "जघन्य (फेटा वंदन)", gujrati: "જઘન્ય (ફેટા વંદન)" },
       slides: [
     {
@@ -44,6 +52,14 @@ var PAGE_DATA = {
 
     thobh: {
     titleSize: "narrow",
+    lastLink: {
+        href: "./Dwadashavart.html",
+        label: {
+            english: "Utkrushta",
+            hindi: "उत्कृष्ट",
+            gujrati: "ઉત્કૃષ્ટ"
+        }
+    },
     title: {
         english: "2. Thobh Vandan",
         hindi: "थोभ वंदन",
